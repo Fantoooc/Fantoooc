@@ -6,7 +6,7 @@
 Linux         - <a href="https://artixlinux.org/">Artix(runit)</a>
 Env           - <a href="https://github.com/hyprwm/hyprland">Hyprland</a> + <a href="https://github.com/noctalia-dev/noctalia">Noctalia</a>
 Browser       - <a href="https://github.com/imputnet/helium">Helium</a>
-File manager  - <a href="https://github.com/lxde/pcmanfm">PCManFM</a>
+File manager  - <a href="https://github.com/lxde/pcmanfm">PCManFM</a> & <a href="https://github.com/noctalia-dev/luciole">luciole</a>
 Code Editor   - <a href="https://codeberg.org/GramEditor/gram">Gram</a>
 Telegram Fork - <a href="https://github.com/exteraSquad/exteraGram">exteraGram</a>
 VPN Client
